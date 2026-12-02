@@ -334,7 +334,7 @@ Last but not least, let's see if dropping either or both of the predictors impro
 We use the convenient `step` function for this - don't forget the `test = LRT` argument, though.
 
 ```{r}
-step(glm_dia, test = "LRT")
+step(glm_aphids, test = "LRT")
 ```
 
 Since neither of our reduced models improve on the AIC versus our original model, we don't drop either predictor, and the process stops there.
