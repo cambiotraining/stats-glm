@@ -902,7 +902,7 @@ Since we've got two predictors, we're going to be efficient and do this in two s
 ## R
 
 ```{r}
-lin_pred <- -2.069 + 0.267 * 8 + 1.962 * 0
+lin_pred <- -2.069 + 0.207 * 8 + 1.962 * 0
 
 # these will give identical results
 exp(lin_pred) / (1 + exp(lin_pred))
@@ -912,7 +912,7 @@ exp(lin_pred) / (1 + exp(lin_pred))
 ## Python
 
 ```{python}
-lin_pred = -2.069 + 0.267 * 8 + 1.962 * 0
+lin_pred = -2.069 + 0.207 * 8 + 1.962 * 0
 
 # these will give identical results
 math.exp(lin_pred) / (1 + math.exp(lin_pred))
